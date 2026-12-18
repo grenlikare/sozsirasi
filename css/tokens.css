@@ -1,0 +1,88 @@
+:root {
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Neutral surfaces & ink */
+  --bg-canvas: #F6F8F9;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F0F3F5;
+  --bg-hover: #EBF0F2;
+
+  --ink-primary: #1F2429;
+  --ink-secondary: #495460;
+  --ink-muted: #5F6B78;
+
+  --border-subtle: #E4E9EE;
+  --border-default: #CFD7DF;
+  --border-strong: #B0BCC7;
+
+  /* Brand Teal (Primary interactive) */
+  --teal-50: #E8F6F7;
+  --teal-100: #CBEAED;
+  --teal-500: #128994;
+  --teal-600: #0D7680;
+  --teal-700: #095D65;
+  --teal-900: #063F45;
+
+  /* Active Charcoal Pill (inspired by reference navigation) */
+  --charcoal-900: #23282D;
+  --charcoal-800: #333A42;
+
+  /* Warm Peach / Coral (Session highlight & active focus) */
+  --peach-50: #FDF3EE;
+  --peach-100: #FAE4DA;
+  --peach-200: #F4C8B6;
+  --peach-500: #D95B4A;
+  --peach-700: #9C2F21;
+
+  /* Warm Honey / Butter Yellow (Tips, hints, optional drills) */
+  --honey-50: #FEF9E6;
+  --honey-100: #FCF0C4;
+  --honey-200: #F3DA88;
+  --honey-600: #B37205;
+  --honey-800: #6B4402;
+
+  /* Sage Green (Completion, mastery, positive feedback) */
+  --sage-50: #EDF7F0;
+  --sage-100: #D6EEDD;
+  --sage-200: #B3DBC0;
+  --sage-600: #287D49;
+  --sage-800: #184F2D;
+
+  /* Danger / Error */
+  --danger-50: #FEF2F2;
+  --danger-200: #FECACA;
+  --danger-700: #B42318;
+
+  /* Focus ring */
+  --focus-ring: #0D7680;
+  --focus-ring-offset: 2px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(24, 34, 43, 0.04);
+  --shadow-sm: 0 4px 14px rgba(24, 34, 43, 0.05);
+  --shadow-md: 0 10px 28px rgba(24, 34, 43, 0.08);
+
+  /* Layout */
+  --container-max: 1120px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+}

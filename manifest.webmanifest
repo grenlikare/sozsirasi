@@ -1,0 +1,19 @@
+{
+  "name": "Söz Sırası · Konuşma Stüdyosu",
+  "short_name": "Söz Sırası",
+  "description": "Yetişkinler için görev temelli, aralıklı tekrarlı ve kanıta dayalı İngilizce konuşma stüdyosu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F8F9",
+  "theme_color": "#0E7C86",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
